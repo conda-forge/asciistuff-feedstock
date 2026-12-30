@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: asciistuff
-  version: "1.4.0"
+  version: "1.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/asciistuff-${{ version }}.tar.gz
-  sha256: 58960f35736b2b0db484de90f1a9b8f8ced23926269e048b505a7b503aede370
+  sha256: 3311817edfdc83bb77673778d360fa7964b3dd532494c34a0789935da7d55920
 
 build:
   number: 0
@@ -27,8 +27,6 @@ requirements:
     - setuptools >=80.0.0
     - setuptools-scm
   run:
-    - colorama
-    - cowpy >=1.1.5
     - pillow >=11.2.0
     - pyfiglet >=1.0.3
     - python >=${{ python_min }}
