@@ -27,8 +27,6 @@ requirements:
     - setuptools >=80.0.0
     - setuptools-scm
   run:
-    - colorama
-    - cowpy >=1.1.5
     - pillow >=11.2.0
     - pyfiglet >=1.0.3
     - python >=${{ python_min }}
